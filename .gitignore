@@ -1,0 +1,10 @@
+# Üretilen geçici çıktılar
+/out.json
+*.html
+
+# Go
+/bin/
+*.test
+
+# OS
+.DS_Store
